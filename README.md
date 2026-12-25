@@ -1,8 +1,8 @@
 # Search Desk Co.
 
-One-page credibility site for Search Desk Co. (`searchdeskhq.com`), an AI Search Visibility (GEO) audit studio for Northern Virginia and DMV med spas.
+One-page credibility site for Search Desk Co. (`searchdeskhq.com`), an AI Search Visibility (GEO) audit studio for local and service businesses.
 
-The page is meant for med spa owners who received a cold email from `tyson@searchdeskhq.com` and want to confirm the studio is real.
+The page is meant for owners and managers who received a cold email from `tyson@searchdeskhq.com` and want to confirm the studio is real.
 
 ## Edit the page
 

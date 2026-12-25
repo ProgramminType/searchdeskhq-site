@@ -174,7 +174,7 @@ h4 {
 h1 {
   margin: 0 0 1.25rem;
   font-size: clamp(2.3rem, 5vw, 4rem);
-  max-width: 14ch;
+  max-width: 16ch;
 }
 
 h2 {
